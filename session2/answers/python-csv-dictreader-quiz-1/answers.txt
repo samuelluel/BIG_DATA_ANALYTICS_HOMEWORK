@@ -1,0 +1,92 @@
+Quiz: Python CSV DictReader Quiz
+Score: 8/10
+
+Question 1
+What does `csv.DictReader(file)` return for each row?
+Selected: 2. A dictionary using column names as keys
+Correct: 2. A dictionary using column names as keys
+Imposters flagged: -
+Expected imposters: -
+Result: Correct
+Explanation: `csv.DictReader` reads each CSV row as a dictionary, using the header row as keys.
+
+Question 2
+Why is dictionary-style access often clearer than index-based access in CSV files?
+Selected: 2. Because column names are more meaningful than numeric indexes
+Correct: 2. Because column names are more meaningful than numeric indexes
+Imposters flagged: -
+Expected imposters: -
+Result: Correct
+Explanation: Accessing columns by name, such as `row["title"]`, is usually clearer and easier to maintain than using indexes.
+
+Question 3
+When using `csv.DictReader`, what type are CSV values read as?
+Selected: 3. Strings
+Correct: 3. Strings
+Imposters flagged: -
+Expected imposters: -
+Result: Correct
+Explanation: CSV values are still read as strings, so numeric conversion must be done manually when needed.
+
+Question 4
+Which of the following are used in this session?
+Selected: 1. `csv.DictReader`
+Correct: 1. `csv.DictReader`; 2. key-based access like `row["title"]`; 3. `break` for first-match search
+Imposters flagged: -
+Expected imposters: -
+Result: Wrong
+Explanation: This session focuses on `csv.DictReader`, key-based access, counters, loops, and `break`, not pandas.
+
+Question 5
+What does `reader.fieldnames` give you?
+Selected: 2. The list of column names
+Correct: 2. The list of column names
+Imposters flagged: -
+Expected imposters: -
+Result: Correct
+Explanation: `reader.fieldnames` returns the column names taken from the CSV header row.
+
+Question 6
+Why do we still use a counter with dictionary rows?
+Selected: 2. Because counting logic still uses loop + condition + counter
+Correct: 2. Because counting logic still uses loop + condition + counter
+Imposters flagged: -
+Expected imposters: -
+Result: Correct
+Explanation: Even though access is by key, counting still depends on looping through rows and increasing a counter when a condition is true.
+
+Question 7
+What is the purpose of `break` when finding the first matching row?
+Selected: 2. It stops the loop after the first match
+Correct: 2. It stops the loop after the first match
+Imposters flagged: -
+Expected imposters: -
+Result: Correct
+Explanation: `break` stops the loop immediately once the first matching row is found.
+
+Question 8
+What is the difference between checking `genres == "Action"` and `"Action" in genres`?
+Selected: 2. The first checks exact equality, while the second checks whether Action appears inside a longer string
+Correct: 2. The first checks exact equality, while the second checks whether Action appears inside a longer string
+Imposters flagged: -
+Expected imposters: -
+Result: Correct
+Explanation: Exact equality matches only `Action`, while `in` also matches values like `Action, Adventure`.
+
+Question 9
+Which of the following are valid tasks from this session?
+Selected: 3. Replace missing years with researched values
+Correct: 1. Count how many movies are from the USA; 2. Find the missing data point in an incomplete dataset; 4. Print only the first 5 data rows
+Imposters flagged: -
+Expected imposters: -
+Result: Wrong
+Explanation: Part 1 includes counting, first rows, exact and partial matches, and finding missing data in `movies_incomplete`. Replacing missing years belongs to Part 2.
+
+Question 10
+What is the time complexity of scanning the CSV row by row to find a match in the worst case?
+Selected: 3. O(n)
+Correct: 3. O(n)
+Imposters flagged: -
+Expected imposters: -
+Result: Correct
+Explanation: In the worst case, the script may inspect every row once, so the time complexity is O(n).
